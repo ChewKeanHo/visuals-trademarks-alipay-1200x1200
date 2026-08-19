@@ -1,6 +1,6 @@
 # Alipay's Trademark Logo 1200x1200 | (Holloway) Chew, Kean Ho's Creative Visuals
 
-[![logo](/share/icons/chewkeanho-visuals-trademarks-alipay/icon-lightblue_1200x1200.svg)](#)
+[![logo](/share/icons/chewkeanho/trademarks/alipay-lightblue_1200x1200.svg)](#)
 
 The Alipay's Trademark Logo. They did not publish any trademark guideline but
 supplied the required yet incompatible material files for it. The preferred
