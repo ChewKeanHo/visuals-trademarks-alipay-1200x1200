@@ -1,4 +1,4 @@
-# Alipay's Trademark Logo 1200x1200 | (Holloway) Chew, Kean Ho's Creative Visuals
+# Alipay's Trademark 1200x1200 Logo | (Holloway) Chew, Kean Ho's Creative Visuals
 
 [![logo](/share/icons/chewkeanho/trademarks/alipay-lightblue_1200x1200.svg)](#)
 
@@ -99,6 +99,7 @@ Please refer to [REFERENCES.md](REFERENCES.md) for the project's references.
 2. Since Alipay did not publish its trademark guidelines, you **MUST** go
    through the following specifications to avoid any unwanted legal
    implications:
+   * https://www.antgroup.com/en/news-media/media-library
    * Standard Global Trademark Laws
    * Local Trademark Laws
 3. For repository trademarks' ownership, this repo uses the `TRADEMARKS.txt` for
@@ -166,7 +167,7 @@ Unless otherwise specified in writing, you **MUST** attribute back to the
 creator(s) as follows:
 
 ```
-Title: Alipay's Trademark Logo 1200x1200
+Title: Alipay's Trademark 1200x1200 Logo
 Creators: Alibaba Group
 Packaged-By: (Holloway) Chew, Kean Ho
 Contact: hello@chewkeanho.com
